@@ -1,0 +1,28 @@
+.card{
+	width: 400px;
+	padding: 20px;
+	margin: 0 auto;
+	border: 1px solid black;
+	border-radius: 10px;
+	text-align: center;
+}
+
+.card h2{
+	margin-bottom: 20px;
+}
+
+.card p{
+	margin-bottom: 20px;
+}
+
+button:hover{
+	color: red;
+}
+
+button{
+	padding: 10px 20px;
+}
+
+*{
+	box-sizing: border-box;
+}

@@ -1,0 +1,28 @@
+#title{
+	color: blue;
+}
+
+.container .card{
+	border: 1px solid red;
+	padding: 20px;
+}
+
+.container .card h2{
+	color: red;
+}
+
+.container .card .job{
+	font-size: 30px;
+}
+
+button:hover{
+	background-color: blue;
+}
+
+input:focus{
+	border-color: greenyellow;
+}
+
+*{
+	box-sizing: border-box;
+}
